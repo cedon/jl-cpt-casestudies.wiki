@@ -1,1 +1,1 @@
-Welcome to the jl-cpt-casestudies wiki!
+# WordPress Custom Post Type Case Studies
